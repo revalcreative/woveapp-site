@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E2D4A"/>
+      <stop offset="100%" style="stop-color:#0D1A2E"/>
+    </linearGradient>
+    <linearGradient id="pajamaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A6FA5"/>
+      <stop offset="100%" style="stop-color:#3A5A8A"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#F5D78E;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#F5D78E;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- Moon glow top left -->
+  <circle cx="150" cy="120" r="140" fill="url(#moonGlow)"/>
+
+  <!-- Stars -->
+  <g fill="#F5D78E" opacity="0.7">
+    <text x="62" y="78" font-size="10" font-family="serif">★</text>
+    <text x="88" y="55" font-size="7" font-family="serif">★</text>
+    <text x="115" y="72" font-size="12" font-family="serif">★</text>
+    <text x="48" y="105" font-size="6" font-family="serif">★</text>
+    <text x="135" y="45" font-size="8" font-family="serif">★</text>
+  </g>
+  <g fill="#F5D78E" opacity="0.4">
+    <text x="680" y="380" font-size="8" font-family="serif">★</text>
+    <text x="720" y="360" font-size="12" font-family="serif">★</text>
+    <text x="700" y="400" font-size="6" font-family="serif">★</text>
+  </g>
+
+  <!-- Moon crescent -->
+  <circle cx="155" cy="115" r="45" fill="#F5D78E" opacity="0.9"/>
+  <circle cx="175" cy="105" r="40" fill="#1E2D4A"/>
+
+  <!-- Left: pajama set illustration -->
+  <!-- Pajama top (long sleeve) -->
+  <rect x="85" y="190" width="120" height="130" rx="10" fill="url(#pajamaGrad)"/>
+  <!-- Collar -->
+  <path d="M 120 192 L 145 215 L 170 192 Z" fill="#3A5A8A"/>
+  <!-- Sleeves -->
+  <rect x="58" y="195" width="32" height="80" rx="10" fill="url(#pajamaGrad)"/>
+  <rect x="200" y="195" width="32" height="80" rx="10" fill="url(#pajamaGrad)"/>
+  <!-- Buttons -->
+  <circle cx="145" cy="232" r="4" fill="#5A80B8" opacity="0.7"/>
+  <circle cx="145" cy="248" r="4" fill="#5A80B8" opacity="0.7"/>
+  <circle cx="145" cy="264" r="4" fill="#5A80B8" opacity="0.7"/>
+  <!-- Star print on top -->
+  <text x="118" y="300" font-size="12" font-family="serif" fill="#F5D78E" opacity="0.5">★ ★</text>
+  <text x="128" y="316" font-size="10" font-family="serif" fill="#F5D78E" opacity="0.5">★ ★</text>
+
+  <!-- Pajama pants -->
+  <rect x="97" y="316" width="52" height="90" rx="8" fill="url(#pajamaGrad)"/>
+  <rect x="155" y="316" width="52" height="90" rx="8" fill="url(#pajamaGrad)"/>
+  <rect x="85" y="316" width="124" height="20" rx="4" fill="#3A5A8A"/>
+  <!-- Waistband -->
+  <rect x="85" y="314" width="124" height="12" rx="4" fill="#2A4A7A"/>
+
+  <!-- Star print on pants -->
+  <text x="100" y="358" font-size="10" font-family="serif" fill="#F5D78E" opacity="0.4">★</text>
+  <text x="162" y="368" font-size="10" font-family="serif" fill="#F5D78E" opacity="0.4">★</text>
+
+  <!-- Checkmark / safe badge -->
+  <circle cx="260" cy="340" r="30" fill="#5B6B54" opacity="0.9"/>
+  <text x="260" y="348" text-anchor="middle" font-size="22" font-family="sans-serif" fill="white">✓</text>
+
+  <!-- Right: text -->
+  <rect x="358" y="90" width="210" height="26" rx="13" fill="#4A6FA5" opacity="0.3"/>
+  <text x="463" y="108" text-anchor="middle" font-family="'Georgia', serif" font-size="10" font-weight="600" fill="#F5D78E" letter-spacing="2.5">PARENT GUIDE 2026</text>
+
+  <text x="358" y="160" font-family="'Georgia', 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F5E8D0">Safe Kids'</text>
+  <text x="358" y="206" font-family="'Georgia', 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F5D78E">Pajamas</text>
+  <text x="358" y="246" font-family="'Georgia', 'Times New Roman', serif" font-size="22" font-weight="600" fill="#F5E8D0" opacity="0.85">What Every Parent Needs</text>
+  <text x="358" y="272" font-family="'Georgia', 'Times New Roman', serif" font-size="22" font-weight="600" fill="#F5E8D0" opacity="0.85">to Know</text>
+
+  <text x="358" y="312" font-family="'Arial', sans-serif" font-size="13" fill="#F5E8D0" opacity="0.7">Flame retardants explained —</text>
+  <text x="358" y="330" font-family="'Arial', sans-serif" font-size="13" fill="#F5E8D0" opacity="0.7">and how to choose without them</text>
+
+  <line x1="358" y1="352" x2="740" y2="352" stroke="#4A6FA5" stroke-width="1" opacity="0.4"/>
+
+  <!-- Category tags -->
+  <rect x="358" y="366" width="96" height="22" rx="11" fill="#4A6FA5" opacity="0.25"/>
+  <text x="406" y="381" text-anchor="middle" font-family="'Arial', sans-serif" font-size="10" font-weight="600" fill="#F5D78E">Snug-Fit Guide</text>
+  <rect x="464" y="366" width="96" height="22" rx="11" fill="#4A6FA5" opacity="0.25"/>
+  <text x="512" y="381" text-anchor="middle" font-family="'Arial', sans-serif" font-size="10" font-weight="600" fill="#F5D78E">Best Brands</text>
+  <rect x="570" y="366" width="96" height="22" rx="11" fill="#4A6FA5" opacity="0.25"/>
+  <text x="618" y="381" text-anchor="middle" font-family="'Arial', sans-serif" font-size="10" font-weight="600" fill="#F5D78E">FR-Free Picks</text>
+
+  <text x="358" y="430" font-family="'Arial', sans-serif" font-size="11" fill="#F5E8D0" opacity="0.35" letter-spacing="2">WOVEAPP.COM</text>
+</svg>
